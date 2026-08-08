@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intro a CSS - Estilos</title>
+        <link rel="stylesheet" href="../css/estilosglobales.css">
+        <link rel="stylesheet" href="../css/index.css">
+
+        <style>
+        /*Dentro de la etiqueta de style escribimos en codigo css*/
+        p{
+            color: darkgreen;
+            font-size: 32 px;
+        }
+
+        #unico{ /*El numeral le indica que "unico" es un id*/
+            color: rgb(255, 0, 0);
+            font-size: 35 px;
+            text-align: center;
+        }
+
+        </style>
+
+</head>
+<body>
+    <h1>
+        Tipos de implementacion de CSS en HTML
+    </h1>
+
+    <ol>
+        <li>
+            Implementacion en linea.
+        </li>
+        <li>
+            Implementacion en el archivo de html
+        </li>
+    </ol>
+
+    <h2>
+        Ejercicios de Implementacion
+    </h2>
+
+    <h2>
+        Ejercicio 1: En linea
+    </h2>
+
+    <!-- Color - Equivale al color del elemento parrafo -->
+    <!-- font-size -- Modificamos el tamaño de 16px a 24px -->
+
+    <p style="color: blue; font-size: 20px; text-align: center;">Estilos en linea son aquellos asignados a los elementos como un atributo.
+        El atributo es el style.
+    </p>
+
+    <h2 class="ejerciciodos">
+        Ejercicio 2: Implementacion en el archivo
+    </h2>
+    
+        <!-- Elemento que contiene los estilos en un archivo de html -->
+    
+    <p id="unico">Implementamos los estilos dentro del archivo de html, se puede en cualquier lugar,
+        pero lo recomendable es en el head del archivo
+    </p>
+
+    <H2 class="Ejerciciotres">
+        Ejercicio 3: Implementacion en un archivo externo de CSS
+    </H2>
+
+    <main>
+        <figure>
+        <a href="./contacto.html">
+            <img src="../assets/img/81LFf7CIIiL.webp" title="Camisa" alt="Camisa Deportiva">
+        </a>
+        <button>
+            Comprar
+        </button>
+        <figcaption class="Ejerciciotres">
+            Camisa deportiva
+        </figcaption>
+    </figure>
+    </main>
+        
+</body>
+</html>

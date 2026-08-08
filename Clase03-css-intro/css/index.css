@@ -1,0 +1,24 @@
+/*
+- En este archivo asignamos o implementamos los estilos de la pagina index.html
+- Necesito vincular este archivo con el de index.html
+*/
+
+
+#unico{
+    background-color: rgb(172, 241, 218);
+}
+
+/*Selector*/
+figure{
+    text-align: center;
+}
+button{
+    text-align: center;
+}
+
+.ejerciciodos{
+    text-align: left;
+}
+.ejerciciotres{
+    text-align: right;
+}

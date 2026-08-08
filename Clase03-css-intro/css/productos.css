@@ -1,0 +1,54 @@
+.botonpanel{
+    width: 80px;
+    height: 40px;
+    border-color: blue;
+    background-color: azure;
+}
+
+.parrafoprod{
+        width: 50vw;
+        text-align: justify;
+}
+.minusculas{
+    text-transform: lowercase;
+    text-decoration: underline;
+}
+.mayusculas{
+    text-transform: uppercase;
+    text-decoration: overline;
+}
+
+.capital{
+    text-transform: capitalize;
+    text-decoration: line-through;
+}
+.ninguno{
+    text-transform: none;
+    text-decoration: none;
+}
+
+section div img{
+    width: 40vw;
+    height: auto;
+}
+
+.boxmodelling{
+    border-top: 5px black double;
+    border-right: 5px black double;
+    border-bottom: 5px black double;
+    border-left: 5px black double;
+    text-align: center;
+
+    width: 25%;
+    height: 25%;
+
+    margin-top: 100px;
+    margin-right: 150px;
+    margin-bottom: 200px;
+    margin-left: 200px;
+
+    padding-top: 100px;
+    padding-right: 150px;
+    padding-bottom: 100px;
+    padding-left: 200px;
+}
